@@ -1,0 +1,12 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+
+# If ever add tooling later (npm, build steps, etc.)
+node_modules/
+dist/
+.env
